@@ -1,0 +1,8 @@
+
+[build-system]
+reuires = ["setuptools>=61"]
+build-backend = ""setuptools.build_meta"
+
+[project]
+name = "test_project"
+version = "0.1.0"
